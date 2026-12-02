@@ -169,6 +169,24 @@ author_profile: false
 
 <div class="members-grid">
   <div class="member-card">
+    <div class="member-name">Luis Frentzen Salim</div>
+    <div class="member-role">PhD Student</div>
+    <div class="member-research">Language Modeling and Multilinguality</div>
+    <div class="member-icons">
+      <div class="member-email">
+        <a href="Luis.Salim@mbzuai.ac.ae">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+      <div class="member-website">
+              <a href="https://luisfrentzen.github.io/" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-globe website-icon"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="member-card">
     <div class="member-name">Rendi Chevi</div>
     <div class="member-role">PhD Student</div>
     <div class="member-research">NLP, Social computing</div>
