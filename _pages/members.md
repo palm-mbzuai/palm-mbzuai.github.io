@@ -165,9 +165,6 @@ author_profile: false
       </div>
     </div>
   </div>
-</div>
-
-<div class="members-grid">
   <div class="member-card">
     <div class="member-name">Luis Frentzen Salim</div>
     <div class="member-role">PhD Student</div>
