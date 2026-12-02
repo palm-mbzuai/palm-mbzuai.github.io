@@ -19,11 +19,11 @@ We purse the questions, for example:
 - How can we approach to understanding language and reasoning in artificial intelligence? (interpretability topics)
 - How and why are language processing and acquisition similar/different between artificial intelligence and humans? 
 
-The PALM Group commenced in Fall 2025 (led by Tatsuki Kuribayashi) and belongs to <a href="https://mbzuai.ac.ae/research-department/natural-language-processing-department/">MBZUAI NLP department</a>.
+The PALM Group commenced in Fall 2025 (led by Tatsuki Kuribayashi) and belongs to <a href="https://mbzuai.ac.ae/research-department/natural-language-processing-department/">MBZUAI NLP Program</a>.
 
 
 ### For future members:
-If you are interested in MSc/PhD opportunities for 2026 admission, you should directly apply via <a href="https://mbzuai.ac.ae/study/graduate-admission-process/">MBZUAI admission page</a> (2025 deadline: December 15th), and specify Tatsuki as a preferred supervisor (in, e.g., Research Statement). Please also check <a href="https://kuribayashi4.github.io/prospective-students.html">this page</a> for prospective students. We do not currently accept internship.
+If you are interested in MSc/PhD opportunities for 2027 Fall admission, you should directly apply via <a href="https://mbzuai.ac.ae/study-artificial-intelligence?gad_source=1&gad_campaignid=24295347510&gbraid=0AAAAA-lV8CQ1YdT7fqugGiJEMCNDEE6dl&gclid=Cj0KCQiAk_DXBhCoARIsAHE-omMw5dq4-AALktTTga_kt1Vp5AakYBfmQ_x9arJ34BcC_NsahRXu1NAaAj1yEALw_wcB">MBZUAI admission page</a> (2026 deadline: December 15th), and specify Tatsuki as a preferred supervisor (in, e.g., Research Statement). We do not currently accept internship.
 
 ## News
 
@@ -120,24 +120,41 @@ If you are interested in MSc/PhD opportunities for 2026 admission, you should di
 </style>
 
 <div class="news-grid">
+  <div class="news-card news-publication">
+    <div class="news-content-wrapper">
+      <div class="news-date">AACL-IJCNLP 2026</div>
+      <div class="news-actual-date">Sep. 2026</div>
+      <div class="news-content">2 papers involving our members have been accepted by AACL-IJCNLP 2026.
+      <ul>
+        <li>Riku Kisako, <u>Tatsuki Kuribayashi</u>, Ryohei Sasano.<br>
+"Are Linguistic and Arithmetic Circuits Dissociated in LLMs?" (main conf.)
+</li>
+<li>
+Ryandito Diandaru, Gleb Kuzmin, Muhammad Dehan Al Kautsar, Zeerak Talat, Xudong Han, Haonan Li, <u>Tatsuki Kuribayashi</u>, Artem Shelmanov, Timothy Baldwin, Fajri Koto.<br>
+"Fairness in Prompting: How Demographic Variations Affect Language Model Outputs." (main conf.)
+        </li>
+      </ul>
+      </div>
+    </div>
+  </div>
 
   <div class="news-card news-publication">
     <div class="news-content-wrapper">
       <div class="news-date">EMNLP 2026</div>
       <div class="news-actual-date">Sep. 2026</div>
-      <div class="news-content">4 main conference long papers involving our members have been accepted by EMNLP 2026.
+      <div class="news-content">4 papers involving our members have been accepted by EMNLP 2026.
       <ul>
-        <li><u>Junlin Li</u>, Sara Alhajeri, <u>Tatsuki Kuribayashi</u>.<br>
-          "Reading Time Modeling with Pixel-Based Language Models."
+        <li><u>Junlin Li</u>, <u>Sara Alhajeri</u>, <u>Tatsuki Kuribayashi</u>.<br>
+          "Reading Time Modeling with Pixel-Based Language Models." (main conf.)
         </li>
         <li>Nadine El-Naggar, <u>Tatsuki Kuribayashi</u>, Ted Briscoe.<br>
-          "Typological Alignment of Stack-Based Language Models on Mildly Context-Sensitive Artificial Languages."
+          "Typological Alignment of Stack-Based Language Models on Mildly Context-Sensitive Artificial Languages." (main conf.)
         </li>
         <li>Kohei Kajikawa, Lin Ai, <u>Tatsuki Kuribayashi</u>, Ethan Gotlieb Wilcox.<br>
-          "Using Language Models to Model the Effects of Context and Coreference during Sentence Comprehension."
+          "Using Language Models to Model the Effects of Context and Coreference during Sentence Comprehension." (main conf.)
         </li>
         <li>Shin Yamaguchi, Masaya Taniguchi, <u>Tatsuki Kuribayashi</u>, Taro Watanabe, Yoshinobu Kano.<br>
-          "Once a Tree, Always a Tree? Cross-lingual Transfer of Hierarchical Generalization in Language Models."
+          "Once a Tree, Always a Tree? Cross-lingual Transfer of Hierarchical Generalization in Language Models." (main conf.)
         </li>
       </ul>
       </div>

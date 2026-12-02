@@ -129,12 +129,12 @@ author_profile: false
 }
 </style>
 
-<h2 class="section-title">Staff</h2>
+
 <div class="members-grid">
   <div class="member-card">
     <div class="member-name">Tatsuki Kuribayashi</div>
     <div class="member-role">Assistant Professor</div>
-    <div class="member-research">NLP, Cognitive modeling</div>
+    <div class="member-research">NLP, Computational Cognitive Modeling</div>
     <div class="member-icons">
       <div class="member-email">
         <a href="mailto:Tatsuki.Kuribayashi@mbzuai.ac.ae">
@@ -144,9 +144,6 @@ author_profile: false
       <div class="member-website">
         <a href="https://kuribayashi4.github.io/" target="_blank" rel="noopener noreferrer">
           <i class="fas fa-globe website-icon"></i>
-        </a>
-        <a href="https://scholar.google.co.jp/citations?user=-bqmkaAAAAAJ" target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-graduation-cap scholar-icon"></i>
         </a>
       </div>
     </div>
@@ -165,15 +162,11 @@ author_profile: false
         <a href="https://chunlam97.github.io/junlin.github.io/" target="_blank" rel="noopener noreferrer">
           <i class="fas fa-globe website-icon"></i>
         </a>
-        <a href="https://scholar.google.com/citations?user=4YucwW4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-graduation-cap scholar-icon"></i>
-        </a>
       </div>
     </div>
   </div>
 </div>
 
-<h2 class="section-title">Students</h2>
 <div class="members-grid">
   <div class="member-card">
     <div class="member-name">Rendi Chevi</div>
@@ -188,9 +181,6 @@ author_profile: false
       <div class="member-website">
               <a href="https://reneren.com/home_en.html" target="_blank" rel="noopener noreferrer">
           <i class="fas fa-globe website-icon"></i>
-        </a>
-        <a href="https://scholar.google.com/citations?user=gU1JEeYAAAAJ" target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-graduation-cap scholar-icon"></i>
         </a>
       </div>
     </div>
