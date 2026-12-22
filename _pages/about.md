@@ -98,6 +98,17 @@ If you are interested in MSc/PhD opportunities for 2027 Fall admission, you shou
   color: #f57c00;
 }
 
+.award-certificate {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 14px auto 0;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
 .news-publication {
   border-left: 4px solid #4caf50;
 }
@@ -120,6 +131,15 @@ If you are interested in MSc/PhD opportunities for 2027 Fall admission, you shou
 </style>
 
 <div class="news-grid">
+  <div class="news-card news-achievement">
+    <div class="news-content-wrapper">
+      <div class="news-date"><a href="https://cpl2026.sites.uu.nl/">CPL 2026</a></div>
+      <div class="news-actual-date">Dec. 2026</div>
+      <div class="news-content"><u>Junlin Li</u> received the <strong>Best Talk Award</strong> for "Tokenization-Free Reading Time Modeling with Pixel-Based Language Models" (non-archival presentation of our <a href="https://aclanthology.org/2026.emnlp-main.1201/">EMNLP paper</a>) at the Computational Psycholinguistics Meeting 2026!</div>
+      <img class="award-certificate" src="/images/Junlin_best_talk.png" alt="Junlin Li Best Talk Award certificate">
+    </div>
+  </div>
+
   <div class="news-card news-publication">
     <div class="news-content-wrapper">
       <div class="news-date">AACL-IJCNLP 2026</div>
